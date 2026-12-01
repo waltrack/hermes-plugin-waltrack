@@ -1,0 +1,28 @@
+name: waltrack
+version: 1.0.0
+description: "Walmart prices for Hermes through the Waltrack API: search walmart.com, read a product's price history, and keep a watchlist that checks prices on a schedule and emails on drops and restocks."
+author: Waltrack
+license: MIT
+requires_hermes: ">=0.21.6"
+provides_tools:
+  - waltrack_search_walmart
+  - waltrack_price_history
+  - waltrack_track_product
+  - waltrack_list_tracked
+  - waltrack_tracked_product
+  - waltrack_update_tracking
+  - waltrack_check_now
+  - waltrack_stop_tracking
+  - waltrack_account
+provides_hooks: []
+provides_middleware: []
+requires_env:
+  - name: WALTRACK_API_KEY
+    description: Waltrack API key
+    url: https://www.waltrack.dev/app
+    secret: true
+config_schema:
+  api_key:
+    type: secret
+    env: WALTRACK_API_KEY
+    label: Waltrack API key
