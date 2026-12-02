@@ -1,5 +1,5 @@
 name: waltrack
-version: 1.0.0
+version: 1.0.1
 description: "Walmart prices for Hermes through the Waltrack API: search walmart.com, read a product's price history, and keep a watchlist that checks prices on a schedule and emails on drops and restocks."
 author: Waltrack
 license: MIT
